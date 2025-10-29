@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F. Pile Service | รับเจาะเสาเข็ม</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <img src="images/logo.png" alt="F. Pile Logo" class="logo">
+  <nav>
+  <a href="#about">เกี่ยวกับเรา</a>
+  <a href="#services">บริการ</a>
+  <a href="#projects">ผลงาน</a>
+  <a href="#contact">ติดต่อ</a>
+  </nav>
+</header>
+
+<section id="services">
+  <h2>บริการของเรา</h2>
+  <ul>
+    <li>เจาะเสาเข็ม ขนาด 35-60 ซม.</li>
+    <li>เสาเข็มไมโครไพล์ ระบบ Dry / Wet</li>
+    <li>งานฐานรากอาคาร – ต่อเติมบ้าน</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>ผลงานที่ผ่านมา</h2>
+  <div class="gallery">
+    <img src="images/pile1.jpg" alt="งานเจาะเสาเข็มไซต์ลาดพร้าว">
+    <img src="images/pile2.jpg" alt="งานเจาะเสาเข็มไซต์บางนา">
+    <img src="images/pile3.jpg" alt="งานเจาะเสาเข็มไซต์พระราม2">
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2>ติดต่อเรา</h2>
+    <p>โทร : <a href="tel:0933659996">093-365-9996</a></p>
+    <p>LINE : <a href="https://line.me/ti/p/YCVCD6Febd" target="_blank">@fpile</a></p>
+    <p>Facebook : <a href="https://www.facebook.com/micropileexpert" target="_blank">micropileexpert</a></p>
+
+    <div class="contact-buttons">
+      <a href="tel:0933659996" class="btn-call">
+        <i class="fa-solid fa-phone"></i> โทรเลย
+      </a>
+      <a href="https://line.me/ti/p/YCVCD6Febd" target="_blank" class="btn-line">
+        <i class="fa-brands fa-line"></i> แอด LINE
+      </a>
+      <a href="https://www.facebook.com/micropileexpert" target="_blank" class="btn-facebook">
+        <i class="fa-brands fa-facebook-f"></i> แฟนเพจ Facebook
+      </a>
+    </div>
+
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.123456789!2d100.123456!3d13.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29f0abcdef123%3A0xabcdef123456!2sMicropile+Expert!5e0!3m2!1sen!2sth!4v1698700000000!5m2!1sen!2sth"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+
+<section id="about" class="about-section">
+  <div class="container">
+    <h2>เกี่ยวกับเรา</h2>
+    <p>
+      บริษัทไมโครไพล์เอ็กซ์เพิร์ต (Micropile Expert) มีประสบการณ์ด้านงานเจาะเสาเข็ม
+      และตอกไมโครไพล์มากกว่า 20 ปี ให้บริการทั้งในกรุงเทพฯ และต่างจังหวัด
+      โดยทีมช่างผู้เชี่ยวชาญพร้อมเครื่องมือครบครัน มั่นใจได้ในคุณภาพและความปลอดภัย
+    </p>
+  </div>
+</section>
+
+<section id="projects" class="projects-section">
+  <div class="container">
+    <h2>ผลงานที่ผ่านมา</h2>
+    <p>ตัวอย่างงานเจาะเสาเข็มและไมโครไพล์ที่เราดำเนินการให้ลูกค้าจริง</p>
+
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="images/หน้างาน1.jpg" alt="หน้างาน 1">
+        <h3>งานเจาะเสาเข็มบ้านพักอาศัย</h3>
+        <p>เขตบางนา กรุงเทพฯ</p>
+      </div>
+
+      <div class="project-card">
+        <img src="images/หน้างาน1.jpg" alt="หน้างาน 2">
+        <h3>งานไมโครไพล์ อาคารพาณิชย์</h3>
+        <p>นนทบุรี</p>
+      </div>
+
+      <div class="project-card">
+        <img src="images/หน้างาน1.jpg" alt="หน้างาน 3">
+        <h3>งานเสาเข็มโรงงาน</h3>
+        <p>สมุทรปราการ</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Smooth Scroll
+  const links = document.querySelectorAll('nav a');
+  links.forEach(link => {
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Highlight menu
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('nav a');
+  const headerHeight = document.querySelector('header').offsetHeight;
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - headerHeight - 10;
+      const sectionHeight = section.offsetHeight;
+      if (window.pageYOffset >= sectionTop && window.pageYOffset < sectionTop + sectionHeight) {
+        current = section.getAttribute('id');
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('active');
+      }
+    });
+  });
+  // Back to Top Button
+    const backToTop = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    backToTop.style.display = 'block';
+  } else {
+    backToTop.style.display = 'none';
+  }
+});
+
+backToTop.addEventListener('click', (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+</script>
+
+<!-- Back to Top -->
+<a href="#" id="backToTop"><i class="fa-solid fa-arrow-up"></i></a>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-flex">
+    <div class="footer-left">
+      © 2025 Micropile Expert. สงวนลิขสิทธิ์ทุกประการ.
+    </div>
+    <div class="footer-right">
+  <a href="tel:0933659996"><i class="fa-solid fa-phone"></i> 093-365-9996</a> | 
+  <a href="https://line.me/ti/p/YCVCD6Febd" target="_blank"><i class="fa-brands fa-line"></i> @fpile</a> | 
+  <a href="https://www.facebook.com/micropileexpert" target="_blank"><i class="fa-brands fa-facebook-f"></i> micropileexpert</a>
+    </div>  
+  </div>
+</footer>
+
+
+</body>
+</html>
